@@ -1,0 +1,30 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}",
+            "args": "./data/SimpleAdd/SimpleAdd.vm"
+        },
+        {
+            "type": "java",
+            "name": "Translator",
+            "request": "launch",
+            "mainClass": "Translator",
+            "projectName": "project07_9c04a28f"
+        },
+        {
+            "type": "java",
+            "name": "VMReader",
+            "request": "launch",
+            "mainClass": "VMReader",
+            "projectName": "project07_9c04a28f",
+            "args": "asdf.txt"
+        }
+    ]
+}
